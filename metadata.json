@@ -1,0 +1,6 @@
+{
+  "name": "PillPulse",
+  "description": "A medicine reminder and pill tracking app with push notifications, scheduling calendar, and secure cloud backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

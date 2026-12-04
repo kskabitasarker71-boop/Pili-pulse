@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">PillPulse</string>
+    <string name="nav_today">Today</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_medications">Meds</string>
+    <string name="nav_backup">Backup</string>
+    <string name="notification_channel_name">Medicine Reminders</string>
+    <string name="notification_channel_desc">Alerts for scheduled medication doses and snoozed reminders</string>
+    <string name="action_mark_taken">Mark Taken</string>
+    <string name="action_snooze_15">Snooze 15m</string>
+    <string name="cd_hero_banner">Botanical apothecary medicine schedule banner</string>
+    <string name="cd_empty_pillbox">Empty pill organizer illustration</string>
+    <string name="cd_add_medication">Add new medication</string>
+    <string name="cd_previous_month">Previous month</string>
+    <string name="cd_next_month">Next month</string>
+    <string name="cd_edit_medication">Edit medication</string>
+    <string name="cd_delete_medication">Delete medication</string>
+    <string name="cd_refill_medication">Refill stock</string>
+</resources>
